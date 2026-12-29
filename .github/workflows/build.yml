@@ -85,7 +85,7 @@ jobs:
 
       - uses: actions/upload-artifact@v6
         with:
-          name: VEXORA-CLIENT-0.0.5
+          name: VEXORA-CLIENT-0.0.6
           path: output/*.jar
           if-no-files-found: error
 
